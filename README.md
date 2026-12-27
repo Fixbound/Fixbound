@@ -53,9 +53,9 @@ Hi, I'm **Santiago Gea** (`@Fixbound`), a **Full-Stack Software Developer** base
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,threejs,html,css,nodejs,express,prisma,sqlite,java,spring,py,docker,cloudflare,cpp,cs,dotnet,rust,tauri,kotlin,androidstudio,git,github&theme=dark&perline=9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,threejs,html,css,nodejs,express,prisma,sqlite,java,spring,py,docker,cloudflare,cpp,cs,dotnet,rust,tauri,kotlin,androidstudio,git,github&theme=light&perline=9" />
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,threejs,html,css,nodejs,express,prisma,sqlite,java,spring,py,docker,cloudflare,cpp,cs,dotnet,rust,tauri,kotlin,androidstudio,git,github&theme=dark&perline=9" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Cthreejs%2Chtml%2Ccss%2Cnodejs%2Cexpress%2Cprisma%2Csqlite%2Cjava%2Cspring%2Cpy%2Cdocker%2Ccloudflare%2Ccpp%2Ccs%2Cdotnet%2Crust%2Ctauri%2Ckotlin%2Candroidstudio%2Cgit%2Cgithub&theme=dark&perline=9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Cthreejs%2Chtml%2Ccss%2Cnodejs%2Cexpress%2Cprisma%2Csqlite%2Cjava%2Cspring%2Cpy%2Cdocker%2Ccloudflare%2Ccpp%2Ccs%2Cdotnet%2Crust%2Ctauri%2Ckotlin%2Candroidstudio%2Cgit%2Cgithub&theme=light&perline=9" />
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Cthreejs%2Chtml%2Ccss%2Cnodejs%2Cexpress%2Cprisma%2Csqlite%2Cjava%2Cspring%2Cpy%2Cdocker%2Ccloudflare%2Ccpp%2Ccs%2Cdotnet%2Crust%2Ctauri%2Ckotlin%2Candroidstudio%2Cgit%2Cgithub&theme=dark&perline=9" alt="Tech Stack" />
   </picture>
 </div>
 
