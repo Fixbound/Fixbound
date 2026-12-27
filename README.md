@@ -12,6 +12,9 @@
   <a href="https://santiagogea.com.ar">
     <img src="https://img.shields.io/badge/Portfolio-santiagogea.com.ar-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
   </a>
+  <a href="https://www.linkedin.com/in/santiago-gea/">
+    <img src="https://img.shields.io/badge/LinkedIn-Santiago%20Gea-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
+  </a>
   <a href="https://github.com/Fixbound/showcase">
     <img src="https://img.shields.io/badge/Project-Showcase-1E1B4B?style=for-the-badge&logo=github&logoColor=818CF8" alt="Project Showcase" />
   </a>
@@ -24,11 +27,13 @@
 
 ### About
 
-Hi, I'm **Santiago Gea** (`@Fixbound`). I build **local-first tools**, **browser extensions**, **WebGL2 graphics**, and **full-stack applications** with a focus on clean architecture, crisp interfaces, and zero-bloat performance.
+Hi, I'm **Santiago Gea** (`@Fixbound`), a **Full-Stack Software Developer** based in **Buenos Aires, Argentina**. I design and ship software end-to-end — from local-first desktop/browser tools and real-time WebGL2 graphics to multi-tenant web apps and native Windows utilities.
 
-- Currently building **[TabWeaver](https://github.com/Fixbound/TabWeaver-Releases)** (Chromium Session Intelligence Engine) and **[Pryzm](https://github.com/Fixbound/showcase/tree/main/pryzm)** (local WebGL2 visual studio).
-- Interested in developer productivity, interactive UI/graph visualization, local AI workflows, and Windows systems programming.
-- Full portfolio, notes & demos at **[santiagogea.com.ar](https://santiagogea.com.ar)**.
+- **Currently building:** **[TabWeaver](https://github.com/Fixbound/TabWeaver-Releases)** (local-first Chromium Session Intelligence Engine with human-in-the-loop AI & graph exploration) and **[Pryzm](https://github.com/Fixbound/showcase/tree/main/pryzm)** (local WebGL2 shader studio with WebCodecs export).
+- **Engineering focus:** clean architecture, deterministic local-first workflows, responsive UIs with zero bloat, real-time systems (WebSockets), and applied AI integrations (RAG with citations, MCP, local LLMs).
+- **Background:** Studying **Information Systems Engineering** at **UTN** (`2024 – present`) with an Electronics Technician background (**ET N.° 1 Otto Krause**).
+- **Languages:** Spanish (native) · English (advanced).
+- **More:** Full portfolio, case studies & contact at **[santiagogea.com.ar](https://santiagogea.com.ar)** or **[LinkedIn](https://www.linkedin.com/in/santiago-gea/)**.
 
 ---
 
@@ -48,11 +53,20 @@ Hi, I'm **Santiago Gea** (`@Fixbound`). I build **local-first tools**, **browser
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,java,spring,cpp,py,html,css,git,github&theme=dark&perline=7" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,java,spring,cpp,py,html,css,git,github&theme=light&perline=7" />
-    <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,java,spring,cpp,py,html,css,git,github&theme=dark&perline=7" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,threejs,html,css,nodejs,express,prisma,sqlite,java,spring,py,docker,cloudflare,cpp,cs,dotnet,rust,tauri,kotlin,androidstudio,git,github&theme=dark&perline=9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,threejs,html,css,nodejs,express,prisma,sqlite,java,spring,py,docker,cloudflare,cpp,cs,dotnet,rust,tauri,kotlin,androidstudio,git,github&theme=light&perline=9" />
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,threejs,html,css,nodejs,express,prisma,sqlite,java,spring,py,docker,cloudflare,cpp,cs,dotnet,rust,tauri,kotlin,androidstudio,git,github&theme=dark&perline=9" alt="Tech Stack" />
   </picture>
 </div>
+
+<br />
+
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Frontend & Web Graphics** | React, TypeScript, Next.js, Vite, Tailwind CSS, WebGL2 / GLSL (OGL), Three.js, WebCodecs, GSAP |
+| **Backend & Real-Time** | Node.js, Express, Prisma, SQLite, Server Actions, REST APIs, Socket.IO, Java / Spring |
+| **AI, Extensions & Integrations** | Chrome Manifest V3 / WXT, RAG with citations, MCP, Ollama / Whisper, Steam Web API |
+| **Systems, Desktop & Mobile** | C++ / Win32 / NTFS MFT, C# / .NET 9, Tauri 2 / Rust, Kotlin / Android / Wear OS, Python |
 
 ---
 
