@@ -12,11 +12,11 @@
   <a href="https://santiagogea.com.ar">
     <img src="https://img.shields.io/badge/Portfolio-santiagogea.com.ar-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
   </a>
-  <a href="https://github.com/Fixbound/TabWeaver-Releases">
-    <img src="https://img.shields.io/badge/Featured-TabWeaver-1E1B4B?style=for-the-badge&logo=sparkles&logoColor=818CF8" alt="TabWeaver" />
+  <a href="https://github.com/Fixbound/showcase">
+    <img src="https://img.shields.io/badge/Project-Showcase-1E1B4B?style=for-the-badge&logo=github&logoColor=818CF8" alt="Project Showcase" />
   </a>
-  <a href="https://github.com/Fixbound?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-@Fixbound-111827?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" />
+  <a href="https://github.com/Fixbound/TabWeaver-Releases">
+    <img src="https://img.shields.io/badge/Download-TabWeaver-064E3B?style=for-the-badge&logo=sparkles&logoColor=34D399" alt="TabWeaver" />
   </a>
 </div>
 
@@ -24,19 +24,23 @@
 
 ### About
 
-Hi, I'm **Santiago Gea** (`@Fixbound`). I build **local-first tools**, **browser extensions**, and **full-stack applications** with a focus on clean architecture, crisp interfaces, and zero-bloat performance.
+Hi, I'm **Santiago Gea** (`@Fixbound`). I build **local-first tools**, **browser extensions**, **WebGL2 graphics**, and **full-stack applications** with a focus on clean architecture, crisp interfaces, and zero-bloat performance.
 
-- Currently building **[TabWeaver](https://github.com/Fixbound/TabWeaver-Releases)** — a local-first Session Intelligence Engine & Side Panel Companion for Chrome, Chromium & Edge.
-- Interested in developer productivity, interactive UI/graph visualization, local AI workflows, and systems programming.
-- More about me and my work at **[santiagogea.com.ar](https://santiagogea.com.ar)**.
+- Currently building **[TabWeaver](https://github.com/Fixbound/TabWeaver-Releases)** (Chromium Session Intelligence Engine) and **[Pryzm](https://github.com/Fixbound/showcase/tree/main/pryzm)** (local WebGL2 visual studio).
+- Interested in developer productivity, interactive UI/graph visualization, local AI workflows, and Windows systems programming.
+- Full portfolio, notes & demos at **[santiagogea.com.ar](https://santiagogea.com.ar)**.
 
 ---
 
-### Featured Project
+### Featured Projects
 
-| Project | Description | Latest Release |
+| Project | Description | Link |
 | :--- | :--- | :---: |
-| **[TabWeaver](https://github.com/Fixbound/TabWeaver-Releases)** | Local-first Session Intelligence Engine & Side Panel Companion for Chrome, Chromium & Edge — smart tab grouping, Obsidian-style Graph Explorer, snapshots, and privacy-first local storage. | [![Release](https://img.shields.io/github/v/release/Fixbound/TabWeaver-Releases?style=flat-square&color=6366F1)](https://github.com/Fixbound/TabWeaver-Releases/releases/latest) |
+| **[TabWeaver](https://github.com/Fixbound/TabWeaver-Releases)** | Local-first Session Intelligence Engine & Side Panel Companion for Chrome, Chromium & Edge — smart tab grouping, Obsidian-style Graph Explorer, snapshots & local storage. | [![Release](https://img.shields.io/github/v/release/Fixbound/TabWeaver-Releases?style=flat-square&color=6366F1)](https://github.com/Fixbound/TabWeaver-Releases/releases/latest) |
+| **[Pryzm](https://github.com/Fixbound/showcase/tree/main/pryzm)** | Local WebGL2 visual studio with real-time GLSL shaders (Studio 1-pass & Lab multi-pass ping-pong pipelines), WebCodecs video export, and embed code generator. | [![Showcase](https://img.shields.io/badge/Showcase-View-0EA5E9?style=flat-square)](https://github.com/Fixbound/showcase/tree/main/pryzm) |
+| **[Pedilo](https://github.com/Fixbound/showcase/tree/main/pedilo)** | Multi-store web catalog & WhatsApp ordering platform for local businesses built with Next.js, Prisma, SQLite & role-based admin panels. | [![Showcase](https://img.shields.io/badge/Showcase-View-10B981?style=flat-square)](https://github.com/Fixbound/showcase/tree/main/pedilo) |
+| **[SkipTogether](https://github.com/Fixbound/showcase/tree/main/skiptogether)** | Real-time multiplayer rooms (Socket.IO + Steam API) to cross-match friends' Steam libraries and vote live on what to play via room code or QR. | [![Showcase](https://img.shields.io/badge/Showcase-View-6366F1?style=flat-square)](https://github.com/Fixbound/showcase/tree/main/skiptogether) |
+| **[Olyst](https://github.com/Fixbound/showcase/tree/main/olyst)** | Native C++ / Win32 ultra-fast file search prototype for Windows reading directly from the NTFS Master File Table (MFT). | [![Showcase](https://img.shields.io/badge/Showcase-View-8B5CF6?style=flat-square)](https://github.com/Fixbound/showcase/tree/main/olyst) |
 
 ---
 
